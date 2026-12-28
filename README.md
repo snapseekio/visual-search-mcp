@@ -8,6 +8,7 @@
     <a href="https://www.snapseek.io/api/mcp"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-10b981" alt="MCP Transport" /></a>
     <a href="https://apps.shopify.com/snapseek"><img src="https://img.shields.io/badge/Shopify-App%20Store-95bf47" alt="Shopify App Store" /></a>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" /></a>
+    <a href="https://www.tensorblock.co/mcp/servers/github-snapseekio-visual-search-mcp-3d13eb87"><img src="https://mcp-index.tensorblock.co/v1/servers/github-snapseekio-visual-search-mcp-3d13eb87/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
   </p>
 </div>
 
