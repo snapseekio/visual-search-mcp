@@ -1,0 +1,50 @@
+{
+  "name": "@snapseek/visual-search-mcp",
+  "version": "1.1.0",
+  "mcpName": "io.github.snapseekio/visual-search-mcp",
+  "description": "AI visual product search & Find Similar MCP server for e-commerce (Fashion Specialist + 1024d Universal Multi-Category engines). Works remotely over Streamable HTTP or locally over stdio with local image_path support.",
+  "type": "module",
+  "main": "./bin/visual-search-mcp.mjs",
+  "bin": {
+    "visual-search-mcp": "./bin/visual-search-mcp.mjs",
+    "snapseek-mcp": "./bin/visual-search-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "start": "node ./bin/visual-search-mcp.mjs",
+    "test": "node ./tests/stdio-bridge.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "visual-search",
+    "image-search",
+    "reverse-image-search",
+    "similar-products",
+    "ecommerce",
+    "shopify",
+    "fashion-ai",
+    "claude",
+    "cursor",
+    "snapseek"
+  ],
+  "author": "SnapSeek (https://www.snapseek.io)",
+  "license": "MIT",
+  "homepage": "https://www.snapseek.io/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/snapseekio/visual-search-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/snapseekio/visual-search-mcp/issues"
+  }
+}

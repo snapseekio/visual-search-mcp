@@ -1,0 +1,51 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.snapseekio/visual-search-mcp",
+  "title": "SnapSeek AI Visual Search",
+  "description": "AI photo search, catalog indexing, and <50ms Find Similar product recommendations for e-commerce (Fashion Specialist + 1024d Universal Multi-Category engines). 500 SKUs free forever.",
+  "websiteUrl": "https://www.snapseek.io/mcp",
+  "repository": {
+    "url": "https://github.com/snapseekio/visual-search-mcp",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "icons": [
+    {
+      "src": "https://www.snapseek.io/images/snapseek-app-logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.snapseek.io/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your SnapSeek API key (format: Bearer sk_live_...). Get a free 500-SKU key at https://www.snapseek.io/dashboard/settings.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@snapseek/visual-search-mcp",
+      "version": "1.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SNAPSEEK_API_KEY",
+          "description": "Your SnapSeek API key (sk_live_...). Free forever for up to 500 indexed SKUs at https://www.snapseek.io/dashboard/settings.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
