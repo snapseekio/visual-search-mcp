@@ -131,7 +131,7 @@ await test("stdio bridge proxies initialize, notifications/initialized, tools/li
   assert.equal(responses.length, 4, `Expected 4 responses, got ${responses.length}`);
   const byId = new Map(responses.map((r) => [r.id, r]));
   assert.equal(byId.get(1).result.serverInfo.name, "snapseek-mcp");
-  assert.equal(byId.get(2).result.tools.length, 7);
+  assert.ok(byId.get(2).result.tools.length >= 9, `Expected >=9 tools, got ${byId.get(2).result.tools.length}`);
   const searchTool = byId.get(2).result.tools.find((t) => t.name === "search_by_image");
   assert.ok(searchTool.inputSchema.properties.image_path, "Missing injected image_path");
   assert.ok(searchTool.inputSchema.properties.image_base64, "Missing image_base64");

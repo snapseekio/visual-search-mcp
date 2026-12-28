@@ -72,16 +72,18 @@ SNAPSEEK_API_KEY=sk_live_YOUR_API_KEY npx -y github:snapseekio/visual-search-mcp
 
 ---
 
-## Built-In Tools (7)
+## Built-In Tools (9)
 
 | Tool | Description | Key Inputs |
 |---|---|---|
 | `get_account_status` | Inspect active plan, indexed SKU quota, monthly queries, QPS, and active AI engine | — |
 | `set_retrieval_profile` | Switch your catalog engine between `universal` (1024d all-category) and `fashion` (outfit detection) | `retrieval_profile` |
-| `index_products` | Index 1–20 products into your private vector index using public URLs, base64, or local file paths | `items[]` (`product_id`, `image_url` / `image_base64` / `image_path`, `title`, `price`, `currency`, `detail_page_url`) |
+| `index_products` | Index 1–20 products using URLs, base64, or local `image_path` with automatic Fashion vs Universal engine classification (`retrieval_profile="auto"`) | `items[]`, `retrieval_profile` |
+| `import_catalog_csv_url` | Bulk import a catalog from any public HTTPS CSV URL (Shopify CSV or generic CSV) with auto engine classification and sync/async execution | `csv_url`, `retrieval_profile`, `max_rows` |
+| `get_import_job_status` | Poll live progress & completion stats for an async CSV import job | `task_id` |
 | `list_indexed_products` | List indexed SKUs in your private SnapSeek catalog with pagination | `limit`, `offset` |
 | `delete_products` | Remove products from both the Elasticsearch vector index and metadata store | `product_ids[]` |
-| `search_by_image` | AI visual search by `image_url`, `image_base64`, or local `image_path` with optional price/currency/title filtering (`use_demo=true` searches public fashion demo) | `image_url` / `image_base64` / `image_path`, `top_k`, `min_price`, `max_price`, `currency`, `title_contains`, `use_demo` |
+| `search_by_image` | AI visual search by `image_url`, `image_base64`, or local `image_path` with price/currency/title filtering (`use_demo=true` searches public fashion demo) | `image_url` / `image_base64` / `image_path`, `top_k`, `min_price`, `max_price`, `currency`, `title_contains`, `use_demo` |
 | `find_similar_products` | Zero-GPU (`<50ms`) Elasticsearch vector similarity lookup for PDP "Visually Similar" & "Sold-Out Alternatives" | `product_id`, `top_k`, `min_price`, `max_price`, `currency`, `title_contains` |
 
 ---
