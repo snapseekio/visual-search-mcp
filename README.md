@@ -4,6 +4,7 @@
   <p><strong>AI photo search, catalog indexing, and &lt;50ms Find Similar product recommendations for e-commerce — over Remote Streamable HTTP or Local Stdio.</strong></p>
   <p>
     <a href="https://www.snapseek.io/mcp"><img src="https://img.shields.io/badge/Docs-snapseek.io%2Fmcp-7c3aed" alt="Docs" /></a>
+    <a href="https://glama.ai/mcp/servers/snapseekio/visual-search-mcp"><img src="https://glama.ai/mcp/servers/snapseekio/visual-search-mcp/badges/score.svg" alt="SnapSeek Visual Search MCP server on Glama" /></a>
     <a href="https://www.snapseek.io/api/mcp"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-10b981" alt="MCP Transport" /></a>
     <a href="https://apps.shopify.com/snapseek"><img src="https://img.shields.io/badge/Shopify-App%20Store-95bf47" alt="Shopify App Store" /></a>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" /></a>
@@ -105,6 +106,14 @@ SNAPSEEK_API_KEY=sk_live_YOUR_API_KEY npx -y github:snapseekio/visual-search-mcp
 | **Elite** | $299.90/mo | $2,998.80/yr | ¥2,158 / 30天 · ¥21,588 / 365天 | 100,000 | 50 QPS |
 
 Manage subscriptions, prepaid passes (Alipay, WeChat Pay, Cards, Apple/Google Pay), and API keys at **[snapseek.io/dashboard/settings](https://www.snapseek.io/dashboard/settings)**.
+
+---
+
+## Inspect Online (Glama)
+
+You can browse all 7 tools, check the server quality score, and test SnapSeek Visual Search MCP online with MCP Inspector via the **[Glama MCP Server Listing](https://glama.ai/mcp/servers/snapseekio/visual-search-mcp)**:
+
+[![SnapSeek Visual Search MCP server](https://glama.ai/mcp/servers/snapseekio/visual-search-mcp/badge.svg)](https://glama.ai/mcp/servers/snapseekio/visual-search-mcp)
 
 ---
 
