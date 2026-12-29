@@ -5,6 +5,7 @@
   <p>
     <a href="https://www.snapseek.io/mcp"><img src="https://img.shields.io/badge/Docs-snapseek.io%2Fmcp-7c3aed" alt="Docs" /></a>
     <a href="https://glama.ai/mcp/servers/snapseekio/visual-search-mcp"><img src="https://glama.ai/mcp/servers/snapseekio/visual-search-mcp/badges/score.svg" alt="SnapSeek Visual Search MCP server on Glama" /></a>
+    <a href="https://mcpservers.org/servers/snapseekio/visual-search-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a>
     <a href="https://www.snapseek.io/api/mcp"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-10b981" alt="MCP Transport" /></a>
     <a href="https://apps.shopify.com/snapseek"><img src="https://img.shields.io/badge/Shopify-App%20Store-95bf47" alt="Shopify App Store" /></a>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" /></a>
